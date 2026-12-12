@@ -4,7 +4,7 @@
 FROM groonga/pgroonga:4.1.1-debian-17@sha256:a9969fe0aba14ebbbab66e2d1e8acd1a7d6a1314e28785646cf0bf3acd80aae4
 
 # renovate: datasource=deb depName=postgresql-17-pgvector registryUrl=https://apt.postgresql.org/pub/repos/apt?suite=trixie-pgdg&components=main&binaryArch=amd64
-ARG PGVECTOR_VERSION=0.8.7-2.pgdg13+1
+ARG PGVECTOR_VERSION=1.0.0-1.pgdg13+1
 
 RUN apt-get update \
     && apt-get install -y --no-install-recommends \
